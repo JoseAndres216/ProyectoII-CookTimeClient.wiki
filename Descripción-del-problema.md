@@ -1,0 +1,3 @@
+CookTime es el nombre para la aplicación, la cual será una red social para que tanto, usuarios, chefs y empresas puedan compartir, crear, comentar y calificar platos y recetas que estos pueden publicar. La idea es que la comunidad de cocina sea más unida y que toda persona tenga acceso a platos de todos tipos en la comodidad de su hogar. 
+
+El desarrollo de la aplicación será mediante la arquitectura _cliente-servidor_ utilizando un Rest API con los lenguajes de programación _Java_ y _C#_.
