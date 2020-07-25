@@ -7,6 +7,8 @@ La planificación se hizo pensando en un tiempo de cuatro semanas.
 
 * En la semana tres se trabajó en los detalles de las recetas para poder ver toda la información de estas, se añadió la pestaña de las búsquedas/recomendaciones, y también se implementaron las paginas de inicio de sesión y la de registrarse como nuevo usuario.
 
-* En la cuarta semana se comenzó a trabajar con el envío de datos de la aplicación móvil hacia el servidor, además se implementaron las pestañas de información del usuario y las notificaciones que este recibe.
+* En la cuarta semana se comenzó a trabajar con el envío de datos de la aplicación móvil hacia el servidor, además se implementaron las pestañas de información del usuario y las notificaciones que este recibe. En esta semana se nos comunicó que tendríamos una semana extra para trabajar.
+
+* En esta última semana se trabajó arduamente en lo que era la conexión con el Api (envío, recibo de datos) para completar todas las funcionalidades principales de la aplicación. También se implementaron las notificaciones de usuario, comentarios para cada post, recomendaciones aleatorias.
 
 Link del proyecto en Jira: https://joseandres216.atlassian.net/secure/RapidBoard.jspa?rapidView=3&projectKey=CT&view=planning.nodetail&selectedIssue=CT-11&issueLimit=100
